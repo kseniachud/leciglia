@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Регистрация — LE CIGLIA</title>
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+<header class="header">
+    <div class="container header__container">
+        <a class="header__logo" href="index.html">
+            <img class="header__logo-image" src="img/logo.png" alt="LE CIGLIA">
+        </a>
+        <button class="header__burger"
+                type="button"
+                aria-label="Открыть меню"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="header__nav">
+            <ul class="header__list">
+                <li class="header__item">
+                    <a class="header__link" href="index.html">Главная</a>
+                </li>
+                <li class="header__item">
+                    <a class="header__link" href="index.html">Услуги</a>
+                </li>
+                <li class="header__item">
+                    <a class="header__link" href="index.html">Специалисты</a>
+                </li>
+                <li class="header__item">
+                    <a class="header__link" href="index.html">Адреса</a>
+                </li>
+            </ul>
+        </nav>
+        <div class="header__actions">
+            <a class="button button--outline" href="login.html">Войти</a>
+            <a class="button button--primary" href="register.html">Регистрация</a>
+        </div>
+</div>
+</header>
+<main class="auth-main">
+    <section class="auth">
+        <div class="auth__container">
+            <form class="auth__form" novalidate>
+                <h2 class="auth__form-title">Создание аккаунта</h2>
+                <p class="auth__form-subtitle">Зарегистрируйтесь, чтобы продолжить</p>
+
+                <div class="auth__field">
+                    <label class="auth__label" for="login">Логин</label>
+                    <input class="auth__input"
+                           type="text"
+                           id="login"
+                           name="login"
+                           placeholder="alex_2026">
+                    <p class="auth__hint">От 5 до 20 символов: латинские буквы, цифры и подчёркивание.</p>
+                    <p class="auth__error" data-error-for="login"></p>
+                </div>
+
+                <div class="auth__field">
+                    <label class="auth__label" for="email">Электронная почта</label>
+                    <input class="auth__input"
+                           type="email"
+                           id="email"
+                           name="email"
+                           placeholder="user@example.com">
+                    <p class="auth__hint">Не более 80 символов.</p>
+                    <p class="auth__error" data-error-for="email"></p>
+                </div>
+
+                <div class="auth__field">
+                    <label class="auth__label" for="age">Возраст</label>
+                    <input class="auth__input"
+                           type="number"
+                           id="age"
+                           name="age"
+                           placeholder="18"
+                           min="13"
+                           max="100">
+                    <p class="auth__hint">Целое число от 13 до 100.</p>
+                    <p class="auth__error" data-error-for="age"></p>
+                </div>
+
+                <div class="auth__field">
+                    <label class="auth__label" for="password">Пароль</label>
+                    <input class="auth__input"
+                           type="password"
+                           id="password"
+                           name="password"
+                           placeholder="Введите пароль">
+                    <p class="auth__hint">От 10 до 30 символов, минимум одна строчная латинская буква и одна цифра.</p>
+                    <p class="auth__error" data-error-for="password"></p>
+                </div>
+
+                <div class="auth__field">
+                    <label class="auth__label" for="password-repeat">Повтор пароля</label>
+                    <input class="auth__input"
+                           type="password"
+                           id="password-repeat"
+                           name="password-repeat"
+                           placeholder="Повторите пароль">
+                    <p class="auth__error" data-error-for="password-repeat"></p>
+                </div>
+
+                <div class="auth__field auth__field--checkbox">
+                    <label class="auth__checkbox-label">
+                        <input class="auth__checkbox" type="checkbox" id="agree" name="agree">
+                        <span>Я принимаю условия использования сервиса</span>
+                    </label>
+                    <p class="auth__error" data-error-for="agree"></p>
+                </div>
+
+                <button class="button button--primary auth__button" type="submit" disabled>
+                    Зарегистрироваться
+                </button>
+            </form>
+
+            <div class="auth__heading">
+                <h1>Создание<br>аккаунта</h1>
+                <p>Присоединяйтесь к LE CIGLIA</p>
+            </div>
+        </div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="container footer__container">
+        <div class="footer__brand">
+            <p class="footer__logo">
+                LE CIGLIA
+            </p>
+            <p class="footer__description">
+                Косметические услуги
+            </p>
+            <p class="footer__description">
+                Ресницы · Маникюр · Педикюр
+            </p>
+        </div>
+        <div class="footer__contacts">
+            <p class="footer__title">
+                Контакты
+            </p>
+            <div class="footer__socials">
+                <a class="footer__social" href="#">
+                    <img src="img/telegram.png" alt="Telegram">
+                </a>
+                <a class="footer__social" href="#">
+                    <img src="img/vk.png" alt="VK">
+                </a>
+                <a class="footer__social" href="#">
+                    <img src="img/instagram.png" alt="Instagram">
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="js/test.js"></script>
+<script src="js/validation.js"></script>
+</body>
+</html>

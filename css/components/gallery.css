@@ -1,0 +1,135 @@
+.gallery {
+    margin-top: 50px;
+    padding: 40px 0 80px;
+    }
+    
+    .gallery__container {
+    display: grid;
+    justify-items: center;
+    width: 100%;
+    }
+    
+    .gallery__heading {
+    font-family: var(--font-family-base);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 50px;
+    }
+    
+    .gallery__heading h2 {
+    margin-left: 35px;
+    }
+    
+    .section-heading__title {
+    margin: 0;
+    }
+    
+    .gallery__link {
+    margin-left: auto;
+    margin-right: 35px;
+    }
+    
+    .gallery__list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px;
+    align-items: center;
+    width: 100%;
+    }
+    
+    .gallery__item {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 10px;
+    transition: box-shadow 0.3s ease;
+    }
+    
+    .gallery__item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+    }
+    
+    .gallery__item:hover {
+    box-shadow: 0 8px 25px rgba(69, 31, 87, 0.3);
+    }
+    
+    .gallery__item:hover img {
+    transform: scale(1.08);
+    }
+    
+    /* Планшеты */
+    @media (max-width: 1024px) {
+    .gallery__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    }
+    
+    .gallery__heading {
+        margin-bottom: 35px;
+    }
+    
+    .gallery__heading h2 {
+        margin-left: 0;
+    }
+    
+    .gallery__link {
+        margin-right: 0;
+    }
+    }
+    
+    /* Телефоны */
+    @media (max-width: 768px) {
+    .gallery {
+    margin-top: 30px;
+    padding: 25px 0 50px;
+    }
+    
+    .gallery__list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+    
+    .gallery__heading {
+        margin-bottom: 25px;
+        gap: 15px;
+    }
+    }
+    
+    /* Маленькие телефоны */
+    @media (max-width: 480px) {
+    .gallery {
+    margin-top: 20px;
+    padding: 20px 0 40px;
+    }
+    
+    .gallery__list {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    
+    .gallery__heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+    
+    .gallery__heading h2 {
+        font-size: 24px;
+    }
+    
+    .gallery__link {
+        margin-left: 0;
+    }
+    
+    .gallery__item {
+        max-width: 350px;
+        justify-self: center;
+    }
+    }

@@ -1,0 +1,14 @@
+@import url('base/normalize.css');
+@import url('base/variables.css'); /* токены */
+@import url('base/fonts.css'); /* шрифты */
+@import url('base/base.css'); /* общие стили  */
+
+@import url('base/auth.css');
+@import url('layout/container.css');
+@import url('layout/header.css');
+@import url('components/gallery.css');
+@import url('layout/footer.css');
+@import url('layout/advantages.css');
+
+@import url('components/button.css');
+@import url('components/hero.css');

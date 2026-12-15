@@ -1,0 +1,186 @@
+.addresses-main {
+    padding-top: 100px;
+}
+
+.addresses {
+    padding: 70px 0 90px;
+    background: #FFFFFF;
+}
+
+.addresses__container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.addresses__heading {
+    text-align: center;
+}
+
+.addresses__title {
+    margin: 0 0 15px;
+    color: #451F57;
+    font-family: "Playfair Display", serif;
+    font-size: 42px;
+    font-weight: 600;
+}
+
+.addresses__description {
+    margin: 0;
+    color: #6E5C73;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+}
+
+.addresses__content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 30px;
+    align-items: stretch;
+}
+
+.addresses__map {
+    min-height: 550px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #FFE8F2;
+    box-shadow: 0 5px 25px rgba(69, 31, 87, 0.1);
+}
+
+.addresses__map-container {
+    width: 100%;
+    height: 100%;
+    min-height: 550px;
+    border-radius: 20px;
+}
+
+.addresses__list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.addresses__list-title {
+    margin: 0 0 5px;
+    color: #451F57;
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+}
+
+.addresses__item {
+    padding: 25px;
+    background: #FFF7FA;
+    border: 1px solid #F5C2DC;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(69, 31, 87, 0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.addresses__item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(69, 31, 87, 0.12);
+}
+
+.addresses__item-title {
+    margin: 0 0 15px;
+    color: #451F57;
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+}
+
+.addresses__item-address,
+.addresses__item-time,
+.addresses__item-phone {
+    margin: 0 0 12px;
+    color: #6E5C73;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.addresses__button {
+    width: 100%;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+@media (max-width: 900px) {
+    .addresses {
+        padding: 50px 0 70px;
+    }
+
+    .addresses__content {
+        grid-template-columns: 1fr;
+    }
+
+    .addresses__map {
+        min-height: 400px;
+    }
+
+    .addresses__map-container {
+        min-height: 400px;
+    }
+
+    .addresses__list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .addresses__list-title {
+        grid-column: 1 / -1;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .addresses-main {
+        padding-top: 76px;
+    }
+
+    .addresses {
+        padding: 35px 0 50px;
+    }
+
+    .addresses__container {
+        gap: 25px;
+    }
+
+    .addresses__title {
+        font-size: 32px;
+    }
+
+    .addresses__description {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .addresses__content {
+        gap: 25px;
+    }
+
+    .addresses__map {
+        min-height: 320px;
+        border-radius: 14px;
+    }
+
+    .addresses__map-container {
+        min-height: 320px;
+        border-radius: 14px;
+    }
+
+    .addresses__list {
+        grid-template-columns: 1fr;
+    }
+
+    .addresses__list-title {
+        font-size: 25px;
+    }
+
+    .addresses__item {
+        padding: 20px;
+    }
+
+    .addresses__item-title {
+        font-size: 20px;
+    }
+}

@@ -1,0 +1,144 @@
+.specialists-main {
+    padding-top: 100px;
+}
+
+.specialists {
+    padding: 70px 0 90px;
+}
+
+.specialists__heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.specialists__title {
+    font-family: "Playfair Display", serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: #451F57;
+    margin-bottom: 15px;
+}
+
+.specialists__description {
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    color: #6E5C73;
+}
+
+.specialists__content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.specialist-card {
+    background: #FFFFFF;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(69, 31, 87, 0.10);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.specialist-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 30px rgba(69, 31, 87, 0.16);
+}
+
+.specialist-card__image {
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+    background: #FFE8F2;
+}
+
+.specialist-card__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.specialist-card:hover .specialist-card__image img {
+    transform: scale(1.05);
+}
+
+.specialist-card__info {
+    padding: 25px;
+}
+
+.specialist-card__name {
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    font-weight: 600;
+    color: #451F57;
+    margin-bottom: 10px;
+}
+
+.specialist-card__position {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #663878;
+    margin-bottom: 12px;
+}
+
+.specialist-card__experience {
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    color: #6E5C73;
+    margin-bottom: 15px;
+}
+
+.specialist-card__description {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #6E5C73;
+}
+
+@media (max-width: 1024px) {
+    .specialists__content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .specialist-card__image {
+        height: 300px;
+    }
+}
+
+@media (max-width: 600px) {
+    .specialists {
+        padding: 45px 0 60px;
+    }
+
+    .specialists__heading {
+        margin-bottom: 35px;
+    }
+
+    .specialists__title {
+        font-size: 32px;
+    }
+
+    .specialists__description {
+        font-size: 14px;
+    }
+
+    .specialists__content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .specialist-card__image {
+        height: 280px;
+    }
+
+    .specialist-card__info {
+        padding: 20px;
+    }
+
+    .specialist-card__name {
+        font-size: 21px;
+    }
+}

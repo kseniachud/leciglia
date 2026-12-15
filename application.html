@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LE CIGLIA - Оформление заявки</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/application.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+
+            <a class="header__logo" href="index.html">
+                <img class="header__logo-image" src="img/logo.png" alt="LE CIGLIA">
+            </a>
+            <button class="header__burger"
+                    type="button"
+                    aria-label="Открыть меню"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li class="header__item">
+                        <a class="header__link" href="index.html">
+                            Главная
+                        </a>
+                    </li>
+                    <li class="header__item">
+                        <a class="header__link" href="services.html">
+                            Услуги
+                        </a>
+                    </li>
+                    <li class="header__item">
+                        <a class="header__link" href="specialists.html">
+                            Специалисты
+                        </a>
+                    </li>
+                    <li class="header__item">
+                        <a class="header__link" href="addresses.html">
+                            Адреса
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <a class="button button--outline" href="login.html">
+                    Войти
+                </a>
+                <a class="button button--primary" href="register.html">
+                    Регистрация
+                </a>
+            </div>
+
+        </div>
+    </header>
+    <main class="application-main">
+        <section class="application">
+            <div class="container application__container">
+
+                <div class="application__heading">
+                    <h1 class="application__title">
+                        Запись на услугу
+                    </h1>
+                    <p class="application__description">
+                        Заполните форму, чтобы записаться на удобное для вас время.
+                        Наш администратор свяжется с вами для подтверждения записи.
+                    </p>
+                </div>
+                <form class="application__form">
+                    <div class="application__group">
+                        <label class="application__label" for="clientName">
+                            Ваше имя
+                        </label>
+                        <input
+                            class="application__input"
+                            type="text"
+                            id="clientName"
+                            name="clientName"
+                            placeholder="Введите ваше имя"
+                            required
+                        >
+                    </div>
+                    <div class="application__group">
+                        <label class="application__label" for="clientPhone">
+                            Номер телефона
+                        </label>
+                        <input
+                            class="application__input"
+                            type="tel"
+                            id="clientPhone"
+                            name="clientPhone"
+                            placeholder="+7 (___) ___-__-__"
+                            required
+                        >
+                    </div>
+                    <div class="application__group">
+                        <label class="application__label" for="service">
+                            Выберите услугу
+                        </label>
+                        <select
+                            class="application__input"
+                            id="service"
+                            name="service"
+                            required
+                        >
+                            <option value="">Выберите услугу</option>
+                            <option value="Наращивание ресниц">Наращивание ресниц</option>
+                            <option value="Маникюр">Маникюр</option>
+                            <option value="Педикюр">Педикюр</option>
+                        </select>
+                    </div>
+                    <div class="application__group">
+                        <label class="application__label" for="specialist">
+                            Выберите специалиста
+                        </label>
+                        <select
+                            class="application__input"
+                            id="specialist"
+                            name="specialist"
+                            required
+                        >
+                            <option value="">Выберите специалиста</option>
+                            <option value="Любой специалист">Любой специалист</option>
+                            <option value="Специалист 1">Специалист 1</option>
+                            <option value="Специалист 2">Специалист 2</option>
+                            <option value="Специалист 3">Специалист 3</option>
+                        </select>
+                    </div>
+                    <div class="application__group">
+                        <label class="application__label" for="visitDate">
+                            Дата посещения
+                        </label>
+                        <input
+                            class="application__input"
+                            type="date"
+                            id="visitDate"
+                            name="visitDate"
+                            required
+                        >
+                    </div>
+                    <div class="application__group">
+                        <label class="application__label" for="visitTime">
+                            Время посещения
+                        </label>
+                        <input
+                            class="application__input"
+                            type="time"
+                            id="visitTime"
+                            name="visitTime"
+                            required
+                        >
+                    </div>
+                    <div class="application__group">
+                        <label class="application__label" for="comment">
+                            Комментарий
+                        </label>
+                        <textarea
+                            class="application__input application__textarea"
+                            id="comment"
+                            name="comment"
+                            placeholder="Дополнительные пожелания (необязательно)"
+                        ></textarea>
+                    </div>
+                    <button class="application__button" type="submit">
+                        Отправить заявку
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer__container">
+
+            <div class="footer__brand">
+                <p class="footer__logo">
+                    LE CIGLIA
+                </p>
+
+                <p class="footer__description">
+                    Косметические услуги
+                </p>
+
+                <p class="footer__description">
+                    Ресницы · Маникюр · Педикюр
+                </p>
+            </div>
+<div class="footer__contacts">
+                <p class="footer__title">
+                    Контакты
+                </p>
+
+                <div class="footer__socials">
+                    <a class="footer__social" href="#">
+                        <img src="img/telegram.png" alt="Telegram">
+                    </a>
+
+                    <a class="footer__social" href="#">
+                        <img src="img/vk.png" alt="VK">
+                    </a>
+
+                    <a class="footer__social" href="#">
+                        <img src="img/instagram.png" alt="Instagram">
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+    <script src="js/test.js"></script>
+</body>
+</html>

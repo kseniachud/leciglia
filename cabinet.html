@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет — LE CIGLIA</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/cabinet.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a class="header__logo" href="index.html">
+                <img class="header__logo-image" src="img/logo.png" alt="LE CIGLIA">
+            </a>
+            <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li class="header__item"><a class="header__link" href="index.html">Главная</a></li>
+                    <li class="header__item"><a class="header__link" href="services.html">Услуги</a></li>
+                    <li class="header__item"><a class="header__link" href="specialists.html">Специалисты</a></li>
+                    <li class="header__item"><a class="header__link" href="addresses.html">Адреса</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <a class="button button--outline" href="login.html">Войти</a>
+                <a class="button button--primary" href="register.html">Регистрация</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="cabinet">
+        <div class="container cabinet__container">
+            <aside class="cabinet__sidebar">
+                <nav class="sidebar-nav">
+                    <ul class="sidebar-nav__list">
+                        <li class="sidebar-nav__item">
+                            <a href="#" class="sidebar-nav__link sidebar-nav__link--active">
+                                <img src="img/user (1) 1.png" alt="" class="sidebar-nav__icon">
+                                Мой кабинет
+                            </a>
+                        </li>
+                        <li class="sidebar-nav__item">
+                            <a href="#" class="sidebar-nav__link">
+                                <img src="img/calendar 1.png" alt="" class="sidebar-nav__icon">
+                                Мои записи
+                            </a>
+                        </li>
+                        <li class="sidebar-nav__item">
+                            <a href="#" class="sidebar-nav__link">
+                                <img src="img/bell 1.png" alt="" class="sidebar-nav__icon">
+                                Уведомления
+                            </a>
+                        </li>
+                        <li class="sidebar-nav__item">
+                            <a href="#" class="sidebar-nav__link">
+                                <img src="img/settings 1.png" alt="" class="sidebar-nav__icon">
+                                Настройки
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <a href="index.html" class="sidebar-nav__link sidebar-nav__link--logout">
+                    <img src="img/exit 1.png" alt="" class="sidebar-nav__icon">
+                    Выйти
+                </a>
+            </aside>
+            <div class="cabinet__content">
+                <h1 class="cabinet__title">Добро пожаловать, Анастасия</h1>
+                <div class="cabinet__widgets">
+                    <div class="widget-card">
+                        <h2 class="widget-card__title">Ближайшая запись</h2>
+                        <p class="widget-card__subtitle">12 сентября, 14:00</p>
+                        <p class="widget-card__main">Ламинирование ресниц</p>
+                        <p class="widget-card__desc">Специалист: Анна В.В</p>
+                        <a href="#" class="button button--outline widget-card__btn">Подробнее →</a>
+                    </div>
+                    <div class="widget-card">
+                        <h2 class="widget-card__title">Ваши бонусы</h2>
+                        <p class="widget-card__main">520 баллов</p>
+                        <a href="#" class="widget-card__link">Как получить больше?</a>
+                        <button type="button" class="button button--outline widget-card__btn">Использовать</button>
+                    </div>
+                </div>
+                <div class="cabinet__section">
+                    <div class="cabinet__section-header">
+                        <h2 class="cabinet__section-title">Мои записи</h2>
+                        <a href="#" class="cabinet__section-link">Все записи →</a>
+                    </div>
+                    <div class="record-card">
+                        <div class="record-card__image">
+                            <img src="img/record-lashes.png" alt="Ламинирование ресниц">
+                        </div>
+                        <div class="record-card__content">
+                            <p class="record-card__subtitle">Ближайшая запись</p>
+                            <p class="record-card__date">12 сентября, 14:00</p>
+                            <h3 class="record-card__title">Ламинирование ресниц</h3>
+                            <p class="record-card__desc">Специалист: Анна В.В</p>
+                        </div>
+                        <div class="record-card__action">
+                            <a href="#" class="button button--outline">Подробнее →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__brand">
+                <p class="footer__logo">LE CIGLIA</p>
+                <p class="footer__description">Косметические услуги</p>
+                <p class="footer__description">Ресницы · Маникюр · Педикюр</p>
+            </div>
+            <div class="footer__contacts">
+                <p class="footer__title">Контакты</p>
+                <div class="footer__socials">
+                    <a class="footer__social" href="#"><img src="img/telegram.png" alt="Telegram"></a>
+                    <a class="footer__social" href="#"><img src="img/vk.png" alt="VK"></a>
+                    <a class="footer__social" href="#"><img src="img/instagram.png" alt="Instagram"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="js/test.js"></script>
+</body>
+</html>

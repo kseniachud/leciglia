@@ -1,0 +1,244 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    min-height: 100px;
+    width: 100%;
+    background-color: var(--color-background);
+    animation: slideUpFade 0.8s cubic-bezier(0.25, 1, 0.5, 1) 0.2s both;
+    }
+    
+    @keyframes slideUpFade {
+    from {
+    opacity: 0;
+    transform: translateY(30px);
+    }
+    to {
+    opacity: 1;
+    transform: translateY(0);
+    }
+    }
+    
+    .header__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    min-height: 88px;
+    }
+    
+    .header__logo {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    text-decoration: none;
+    }
+    
+    .header__logo-image {
+    display: block;
+    width: 130px;
+    height: auto;
+    object-fit: contain;
+    transition: var(--transition);
+    }
+    
+    .header__logo:hover .header__logo-image {
+    opacity: 0.8;
+    }
+    
+    .header__nav {
+    display: flex;
+    align-items: center;
+    }
+    
+    .header__list {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    }
+    
+    .header__item {
+    display: flex;
+    align-items: center;
+    }
+    
+    .header__link {
+    position: relative;
+    display: inline-block;
+    padding: 8px 0;
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    color: var(--color-text);
+    text-decoration: none;
+    transition: var(--transition);
+    }
+    
+    .header__link:hover {
+    color: var(--color-primary);
+    }
+    
+    .header__link--active {
+    color: var(--color-primary);
+    }
+    
+    .header__link--active::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 2px;
+    background-color: var(--color-primary);
+    border-radius: 2px;
+    }
+    
+    .header__actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+    }
+    
+    .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 20px;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: var(--transition);
+    }
+    
+    .button--outline {
+    color: var(--color-primary);
+    background-color: transparent;
+    border-color: var(--color-primary);
+    }
+    
+    .button--outline:hover {
+    color: var(--color-background);
+    background-color: var(--color-primary);
+    }
+    
+    .button--primary {
+    color: var(--color-background);
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    }
+    
+    .button--primary:hover {
+    background-color: var(--color-primary-light);
+    border-color: var(--color-primary-light);
+    }
+    
+    /* Бургер-меню */
+    
+    .header__burger {
+    display: none;
+    }
+    
+    /* Планшеты и телефоны */
+    
+    @media (max-width: 900px) {
+    .header {
+    min-height: 76px;
+    }
+    
+    .header__container {
+        position: relative;
+        flex-direction: row;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 0;
+        min-height: 76px;
+    }
+    
+    .header__burger {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+        width: 42px;
+        height: 42px;
+        padding: 8px;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        z-index: 1002;
+    }
+    
+    .header__burger span {
+        display: block;
+        width: 26px;
+        height: 3px;
+        border-radius: 3px;
+        background-color: #451F57;
+        transition: 0.3s ease;
+    }
+    
+    .header__nav,
+    .header__actions {
+        display: none;
+        width: 100%;
+    }
+    
+    .header--menu-open .header__nav,
+    .header--menu-open .header__actions {
+        display: flex;
+    }
+    
+    .header--menu-open .header__nav {
+        justify-content: center;
+        padding-top: 20px;
+    }
+    
+    .header__list {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+    
+    .header--menu-open .header__actions {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 20px 0;
+    }
+    
+    .header__actions .button {
+        width: 180px;
+        text-align: center;
+    }
+    
+    .header--menu-open .header__burger span:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+    }
+    
+    .header--menu-open .header__burger span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .header--menu-open .header__burger span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+    }
+    
+    /* Маленькие телефоны */
+    
+    @media (max-width: 600px) {
+    .header__logo-image {
+    width: 125px;
+    }
+    }

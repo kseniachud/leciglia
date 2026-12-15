@@ -1,0 +1,337 @@
+.auth-main {
+    padding-top: 0;
+}
+    
+.auth {
+    min-height: calc(100vh - 100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    background:
+    linear-gradient(rgba(255, 232, 242, 0.45), rgba(255, 232, 242, 0.45)),
+    url("../img/background2.png") center/cover no-repeat;
+}
+    
+.auth__container {
+    width: 100%;
+    max-width: 1100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+    
+.auth__form {
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(69, 31, 87, 0.15);
+}
+    
+.auth__form-title {
+    margin: 0 0 30px;
+    color: #451F57;
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    text-align: center;
+}
+    
+.auth__label {
+    margin-bottom: 8px;
+    color: #451F57;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+}
+    
+.auth__input {
+    width: 100%;
+    min-height: 48px;
+    margin-bottom: 20px;
+    padding: 12px 15px;
+    border: 1px solid #F5C2DC;
+    border-radius: 10px;
+    outline: none;
+    background: #FFFFFF;
+    color: #1F1424;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+    
+.auth__input:focus {
+    border-color: #663878;
+    box-shadow: 0 0 0 3px rgba(102, 56, 120, 0.12);
+}
+    
+.auth__input::placeholder {
+    color: #A99BAE;
+}
+    
+.auth__button {
+    width: 100%;
+    min-height: 48px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+    
+.auth__switch {
+    margin: 25px 0 0;
+    color: #6E5C73;
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    text-align: center;
+}
+    
+.auth__switch a {
+    color: #663878;
+    font-weight: 600;
+    text-decoration: none;
+}
+    
+.auth__switch a:hover {
+    text-decoration: underline;
+}
+    
+.auth__heading {
+    max-width: 450px;
+    color: #451F57;
+    text-align: right;
+}
+    
+.auth__heading h1 {
+    margin: 0 0 15px;
+    font-family: "Playfair Display", serif;
+    font-size: 56px;
+    line-height: 1.2;
+}
+    
+.auth__heading p {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+}
+    
+@media (max-width: 900px) {
+    .auth {
+    min-height: calc(100vh - 76px);
+    padding: 40px 20px;
+}
+    
+    .auth__container {
+        justify-content: center;
+    }
+    
+    .auth__heading {
+        display: none;
+    }
+    
+    .auth__form {
+        max-width: 480px;
+    }
+    }
+    
+    
+    @media (max-width: 480px) {
+    .auth {
+    padding: 30px 15px;
+    }
+    
+    .auth__form {
+        padding: 25px 20px;
+        border-radius: 16px;
+    }
+    
+    .auth__form-title {
+        font-size: 27px;
+        margin-bottom: 25px;
+    }
+    
+    .auth__input {
+        min-height: 45px;
+        font-size: 13px;
+    }
+    
+    .auth__switch {
+        font-size: 12px;
+        }
+    }
+
+.auth-main {
+    padding-top: 150px;
+}
+
+.auth {
+    min-height: calc(100vh - 100px);
+    padding-top: 40px;
+}
+
+@media (max-width: 900px) {
+    .auth-main {
+        padding-top: 76px;
+    }
+
+    .auth {
+        min-height: calc(100vh - 76px);
+    }
+}
+
+.auth__field {
+    margin-bottom: 18px;
+}
+
+.auth__field--checkbox {
+    margin-bottom: 22px;
+}
+
+.auth__hint {
+    margin: 6px 0 0;
+    color: #8a7a90;
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.auth__error {
+    margin: 6px 0 0;
+    min-height: 16px;
+    color: #d93025;
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.auth__input.auth__input--invalid {
+    border-color: #d93025;
+    background: #fff5f5;
+}
+
+.auth__input.auth__input--valid {
+    border-color: #2e7d32;
+}
+
+.auth__checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    cursor: pointer;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    color: #451f57;
+    line-height: 1.4;
+}
+
+.auth__checkbox {
+    margin-top: 2px;
+    width: 18px;
+    height: 18px;
+    accent-color: #663878;
+    flex-shrink: 0;
+}
+
+.auth__checkbox-label.auth__checkbox-label--invalid {
+    color: #d93025;
+}
+
+.auth__button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    background: #9a7ba6;
+}
+
+.auth__form-subtitle {
+    margin: 0 0 20px;
+    color: #6e5c73;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(31, 20, 36, 0.6);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal__content {
+    width: 100%;
+    max-width: 400px;
+    padding: 35px 25px;
+    background: #ffffff;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(69, 31, 87, 0.25);
+    animation: modalShow 0.3s ease;
+    box-sizing: border-box;
+}
+
+.modal__title {
+    margin: 0 0 15px;
+    color: #451f57;
+    font-family: "Playfair Display", serif;
+    font-size: 26px;
+}
+
+.modal__message {
+    margin: 0 0 25px;
+    color: #6e5c73;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    white-space: pre-line;
+}
+
+.modal__button {
+    padding: 12px 35px;
+    border: none;
+    border-radius: 10px;
+    background: #663878;
+    color: #ffffff;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.modal__button:hover {
+    background: #451f57;
+}
+
+.modal__button:focus-visible {
+    outline: 2px solid #451f57;
+    outline-offset: 3px;
+}
+
+@keyframes modalShow {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body.modal-open {
+    overflow: hidden;
+}

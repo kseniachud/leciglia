@@ -1,0 +1,100 @@
+.advantages__list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    }
+    
+    .advantage {
+    padding-top: 80px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-width: 0;
+    }
+    
+    .advantage__image {
+    width: auto;
+    }
+    
+    .advantage__image img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    }
+    
+    .advantage__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    }
+    
+    .advantage__title {
+    font-family: var(--font-family-base);
+    width: 100%;
+    margin: 0 0 10px;
+    text-align: center;
+    }
+    
+    .advantage__text {
+    max-width: 300px;
+    margin: 0;
+    text-align: center;
+    }
+    
+    /* Планшеты */
+    @media (max-width: 1024px) {
+    .advantages__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+    }
+    
+    .advantage {
+        padding-top: 50px;
+    }
+    }
+    
+    /* Телефоны */
+    @media (max-width: 768px) {
+    .advantages__list {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    }
+    
+    .advantage {
+        padding-top: 30px;
+        grid-template-columns: auto 1fr;
+        max-width: 420px;
+        width: 100%;
+        margin: 0 auto;
+    }
+    
+    .advantage__text {
+        max-width: 280px;
+    }
+    }
+    
+    /* Маленькие телефоны */
+    @media (max-width: 480px) {
+    .advantage {
+    padding-top: 20px;
+    gap: 10px;
+    }
+    
+    .advantage__image img {
+        max-width: 90px;
+    }
+    
+    .advantage__title {
+        font-size: 16px;
+    }
+    
+    .advantage__text {
+        font-size: 14px;
+    }
+    }

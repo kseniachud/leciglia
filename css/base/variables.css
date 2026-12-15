@@ -1,0 +1,64 @@
+:root {
+    --color-primary: #451F57;
+    --color-primary-light: #663878;
+    --color-pink: #F5C2DC;
+    --color-pink-light: #FFE8F2;
+    --color-background: #FFFFFF;
+    --color-text: #1F1424;
+    --color-text-muted: #6E5C73;
+    
+    --font-family-heading: "Playfair Display", serif;
+    --font-family-base: "Montserrat", sans-serif;
+    
+    --font-size-xs: 12px;
+    --font-size-sm: 14px;
+    --font-size-md: 16px;
+    --font-size-lg: 20px;
+    --font-size-xl: 32px;
+    --font-size-xxl: 56px;
+    
+    --space-xs: 8px;
+    --space-sm: 16px;
+    --space-md: 24px;
+    --space-lg: 40px;
+    --space-xl: 64px;
+    --space-xxl: 80px;
+    
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    
+    --container-width: 1760px;
+    --container-padding: 80px;
+    
+    --transition: 0.3s ease;
+    }
+    
+    /* Планшеты */
+    @media (max-width: 1024px) {
+    :root {
+    --container-padding: 24px;
+    --font-size-xxl: 44px;
+    --font-size-xl: 28px;
+    }
+    }
+    
+    /* Телефоны */
+    @media (max-width: 768px) {
+    :root {
+    --container-padding: 18px;
+    --font-size-xxl: 36px;
+    --font-size-xl: 26px;
+    --font-size-lg: 18px;
+    }
+    }
+    
+    /* Маленькие телефоны */
+    @media (max-width: 480px) {
+    :root {
+    --container-padding: 14px;
+    --font-size-xxl: 30px;
+    --font-size-xl: 24px;
+    --font-size-lg: 16px;
+    }
+    }

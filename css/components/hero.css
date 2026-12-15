@@ -1,0 +1,126 @@
+.hero {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    align-items: center;
+    min-height: 600px;
+    margin: 20px 60px 0;
+    padding: 40px;
+    background-color: var(--color-pink-light);
+    background-image: url("../../img/background2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    box-sizing: border-box;
+    }
+    
+    .hero__container {
+    grid-column: 1 / 7;
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    width: 100%;
+    }
+    
+    .hero__content {
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    width: 100%;
+    max-width: 600px;
+    min-height: 360px;
+    padding: 40px;
+    background-color: white;
+    border-radius: 50%;
+    box-sizing: border-box;
+    text-align: center;
+    }
+    
+    .hero__title {
+    margin: 0 0 20px;
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-xxl);
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--color-primary);
+    }
+    
+    .hero__promo {
+    margin-bottom: 24px;
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-lg);
+    color: var(--color-text-muted);
+    }
+    
+    /* Планшеты */
+    @media (max-width: 1024px) {
+    .hero {
+    grid-template-columns: 1fr;
+    min-height: 520px;
+    margin: 20px 24px 0;
+    padding: 30px;
+    background-position: center;
+    }
+    
+    .hero__container {
+        grid-column: 1;
+    }
+    
+    .hero__content {
+        max-width: 500px;
+        min-height: 340px;
+        padding: 35px;
+    }
+    }
+    
+    /* Телефоны */
+    @media (max-width: 768px) {
+    .hero {
+    min-height: 480px;
+    margin: 16px 18px 0;
+    padding: 24px 16px;
+    background-position: center;
+    }
+    
+    .hero__content {
+        max-width: 420px;
+        min-height: 320px;
+        padding: 30px;
+    }
+    
+    .hero__title {
+        font-size: clamp(26px, 6vw, 36px);
+    }
+    
+    .hero__promo {
+        font-size: 16px;
+        margin-bottom: 18px;
+    }
+    }
+    
+    /* Маленькие телефоны */
+    @media (max-width: 480px) {
+    .hero {
+    min-height: 420px;
+    margin: 12px 14px 0;
+    padding: 20px 10px;
+    border-radius: 8px;
+    }
+    
+    .hero__content {
+        width: 100%;
+        max-width: 340px;
+        min-height: 290px;
+        padding: 24px;
+    }
+    
+    .hero__title {
+        font-size: 26px;
+        margin-bottom: 14px;
+    }
+    
+    .hero__promo {
+        font-size: 14px;
+        margin-bottom: 16px;
+    }
+    }
